@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica PISA | Mercadillo ecológico</title>
+  <meta name="description" content="Actividad interactiva de matemáticas tipo PISA sobre un mercadillo ecológico." />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="mercadillo-page">
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <header class="wrap activity-header">
+    <a class="back-link" href="../index.html">Volver a la portada</a>
+    <h1>Práctica PISA | Mercadillo ecológico</h1>
+    <p class="subtitle">
+      En el mercadillo del instituto se venden productos ecológicos y se analizan cantidades,
+      recetas, volúmenes, costes y sistemas de ecuaciones.
+    </p>
+    <div class="pillbar" aria-label="Competencias trabajadas">
+      <span class="pill">Gráficas</span>
+      <span class="pill">Conversión de unidades</span>
+      <span class="pill">Volúmenes</span>
+      <span class="pill">Funciones lineales</span>
+      <span class="pill">Sistemas de ecuaciones</span>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card scenario">
+      <h2>Situación</h2>
+      <p>Durante el fin de semana se organiza un mercadillo ecológico con aceite, almendras y ajos.</p>
+
+      <div class="scenario-grid">
+        <article class="mini">
+          <h3>Cantidades vendidas</h3>
+          <ul>
+            <li>Aceite (litros): viernes 6, sábado 7, domingo 7,5.</li>
+            <li>Almendras (kg): viernes 5,5, sábado 5, domingo 6.</li>
+            <li>Ajos (kg): viernes 3, sábado 4, domingo 3,5.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Productos y pesos</h3>
+          <ul>
+            <li>Las almendras se venden en bolsas de 200 g.</li>
+            <li>Una bolsa de ajos pesa 50 g más que una de almendras.</li>
+            <li>Por tanto, cada bolsa de ajos pesa 250 g.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Receta del ajoblanco</h3>
+          <ul>
+            <li>Para 4 personas: 100 ml de aceite de oliva.</li>
+            <li>También lleva 30 ml de vinagre y otros ingredientes.</li>
+            <li>Recuerda: 1 litro = 1 dm³.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Coste del puesto</h3>
+          <p>La fórmula <strong>\(y = 145x + 75\)</strong> expresa el precio del puesto.</p>
+          <p>\(x\) = superficie en \(\text{m}^2\)</p>
+          <p>\(y\) = coste en euros</p>
+        </article>
+      </div>
+
+      <div class="mini points-mini">
+        <h3>Mesa y aceite</h3>
+        <p>La mesa del puesto contiene cajas, botellas y vasos. En toda la semana se venden 68 botellas de aceite y se recaudan 477 euros.</p>
+      </div>
+    </section>
+
+    <section class="card quiz">
+      <h2>Preguntas</h2>
+
+      <form id="quizForm" novalidate>
+        <div class="question" data-answer='["b","c"]' data-type="multi">
+          <p class="q-title">9. Fijándote en la gráfica Cantidades vendidas el fin de semana, señala las dos afirmaciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q1" value="a" /> El viernes se vendieron 5,5 − 3 = 2,5 kg más de ajos que de almendras.</label>
+            <label class="option"><input type="checkbox" name="q1" value="b" /> Se han vendido 20,5 litros de aceite durante el fin de semana.</label>
+            <label class="option"><input type="checkbox" name="q1" value="c" /> El sábado, la diferencia entre la cantidad de almendras y ajos vendidos ha sido de 1 kg.</label>
+            <label class="option"><input type="checkbox" name="q1" value="d" /> El domingo se ha vendido un 10% más de ajos que el sábado.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">10. Si una bolsa de ajos pesa 50 g más que una de almendras, ¿cuántas bolsas de ajos se vendieron el sábado?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q2" value="a" /> 18 bolsas</label>
+            <label class="option"><input type="radio" name="q2" value="b" /> 15 bolsas</label>
+            <label class="option"><input type="radio" name="q2" value="c" /> 16 bolsas</label>
+            <label class="option"><input type="radio" name="q2" value="d" /> 14 bolsas</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a","d"]' data-type="multi">
+          <p class="q-title">11. Siguiendo la receta del ajoblanco, calcula la cantidad de aceite de oliva necesaria para 60 personas.</p>
+          <p class="q-help">Marca las dos respuestas correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q3" value="a" /> 1500 ml</label>
+            <label class="option"><input type="checkbox" name="q3" value="b" /> 1,7 dm³</label>
+            <label class="option"><input type="checkbox" name="q3" value="c" /> 1700 ml</label>
+            <label class="option"><input type="checkbox" name="q3" value="d" /> 1,5 dm³</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a"]' data-type="single">
+          <p class="q-title">12. Atendiendo a la información de Prueba el rico ajoblanco, ¿cuánta cantidad de ajoblanco hay en cada vaso?</p>
+          <p class="q-help">El vaso es un cilindro de diámetro \(8\,\text{cm}\), altura \(15\,\text{cm}\) y se llena a \(\frac{2}{3}\) de su capacidad.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q4" value="a" /> pi · 16 · 10 = 502,4 cm³</label>
+            <label class="option"><input type="radio" name="q4" value="b" /> pi · 64 · 15 = 3014,4 cm³</label>
+            <label class="option"><input type="radio" name="q4" value="c" /> pi · 16 · 15 = 753,6 cm³</label>
+            <label class="option"><input type="radio" name="q4" value="d" /> pi · 64 · 10 = 2009,6 cm³</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["d"]' data-type="single">
+          <p class="q-title">13. ¿Qué gráfica describe la fórmula del coste del puesto y = 145x + 75?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q5" value="a" /> Recta creciente que empieza alrededor de 300 euros.</label>
+            <label class="option"><input type="radio" name="q5" value="b" /> Recta decreciente.</label>
+            <label class="option"><input type="radio" name="q5" value="c" /> Curva creciente no lineal.</label>
+            <label class="option"><input type="radio" name="q5" value="d" /> Recta creciente que corta el eje en 75 euros.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">14. Según la fórmula del coste del puesto, calcula la superficie de un puesto que ha costado 1090 euros.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q6" value="a" /> 6,5 m²</label>
+            <label class="option"><input type="radio" name="q6" value="b" /> 7 m²</label>
+            <label class="option"><input type="radio" name="q6" value="c" /> 8 m²</label>
+            <label class="option"><input type="radio" name="q6" value="d" /> 6 m²</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">15. Sobre la mesa del puesto se ven cajas, botellas y vasos. ¿Qué fórmulas usarías para calcular la superficie de la mesa que ocupan?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q7" value="a" /> Área del triángulo y del cuadrado</label>
+            <label class="option"><input type="radio" name="q7" value="b" /> Área del rectángulo y del círculo</label>
+            <label class="option"><input type="radio" name="q7" value="c" /> Área del trapecio y volumen del cilindro</label>
+            <label class="option"><input type="radio" name="q7" value="d" /> Área del círculo y volumen del cono</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b","c"]' data-type="multi">
+          <p class="q-title">16. Plantea el sistema de ecuaciones que permite calcular el número de botellas grandes y pequeñas vendidas en la semana.</p>
+          <p class="q-help">Botella grande: 9 euros. Botella pequeña: 6 euros. Se vendieron 68 botellas y se recaudaron 477 euros.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q8" value="a" /> x + y = 477 y 9x + 6y = 68</label>
+            <label class="option"><input type="checkbox" name="q8" value="b" /> x + y = 68 y 9x + 6y = 477</label>
+            <label class="option"><input type="checkbox" name="q8" value="c" /> y = 68 − x y 3x + 2y = 159</label>
+            <label class="option"><input type="checkbox" name="q8" value="d" /> x + 9y = 68 y 6x + y = 477</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="primary" id="checkBtn">Corregir</button>
+          <button type="button" class="secondary" id="resetBtn">Reiniciar</button>
+        </div>
+      </form>
+
+      <p class="legend">Actividad de práctica para aplicar las matemáticas a ventas, recetas y organización de un mercadillo.</p>
+    </section>
+  </main>
+
+  <section class="card results wrap" id="resultsBox" aria-live="polite">
+    <h2>Resultado</h2>
+    <p class="score" id="scoreText">0 / 8</p>
+    <p class="summary" id="summaryText"></p>
+  </section>
+
+  <footer class="site-footer wrap">
+    <p>Recurso de práctica para conectar razonamiento matemático y economía cotidiana.</p>
+    <p>Recurso elaborado por Sergio Jodral Estepa, profesor de Matemáticas del IES Marqués de Comares.</p>
+  </footer>
+
+  <script src="../js/math-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script src="../js/mercadillo.js"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>

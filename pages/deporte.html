@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica PISA | Practicamos deporte</title>
+  <meta name="description" content="Actividad interactiva de matemáticas tipo PISA sobre deporte y hábitos saludables." />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="deporte-page">
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <header class="wrap activity-header">
+    <a class="back-link" href="../index.html">Volver a la portada</a>
+    <h1>Práctica PISA | Practicamos deporte</h1>
+    <p class="subtitle">
+      Un grupo de estudiantes analiza datos de deporte, energía y geometría.
+      Resuelve los retos combinando cálculo, interpretación y sentido crítico.
+    </p>
+    <div class="pillbar" aria-label="Competencias trabajadas">
+      <span class="pill">Porcentajes</span>
+      <span class="pill">Conversión de unidades</span>
+      <span class="pill">Sistemas de ecuaciones</span>
+      <span class="pill">Longitud de circunferencia</span>
+      <span class="pill">Áreas</span>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card scenario">
+      <h2>Situación</h2>
+      <p>El alumnado quiere comenzar a practicar deporte. Esta es la información disponible.</p>
+
+      <div class="scenario-grid">
+        <article class="mini">
+          <h3>Alumnado participante</h3>
+          <ul>
+            <li>Baloncesto: 12</li>
+            <li>Natación: 24</li>
+            <li>Tenis: 8</li>
+            <li>Patinaje: 6</li>
+            <li>Total alumnado: 50</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Energía consumida</h3>
+          <ul>
+            <li>Baloncesto: 344 calorías/hora</li>
+            <li>Natación: 6 calorías/minuto</li>
+            <li>Tenis: 0,418 kilocalorías/hora</li>
+            <li>Patinaje: 8 calorías/minuto</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Preferencias del alumnado</h3>
+          <ul>
+            <li>Tenis: 40%</li>
+            <li>Baloncesto: 30%</li>
+            <li>Patinaje: 17,5%</li>
+            <li>Natación: porcentaje restante</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Campo de baloncesto</h3>
+          <ul>
+            <li>Pista interior: 28 m × 16 m</li>
+            <li>Zona de seguridad alrededor: 2 m</li>
+            <li>Circunferencia central con radio 2 m</li>
+          </ul>
+          <div class="formula">\(L = 2 \cdot \pi \cdot r\)</div>
+        </article>
+      </div>
+
+      <div class="mini points-mini">
+        <h3>Tiro a canasta</h3>
+        <p>Carmen ha encestado 19 balones con tiros de 2 y 3 puntos, sumando 42 puntos en total.</p>
+      </div>
+    </section>
+
+    <section class="card quiz">
+      <h2>Preguntas</h2>
+
+      <form id="quizForm" novalidate>
+        <div class="question" data-answer='["c","d"]' data-type="multi">
+          <p class="q-title">1. Fijándote en la tabla de alumnado participante, selecciona las dos afirmaciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q1" value="a" /> El alumnado que practica patinaje es el doble del que practica baloncesto.</label>
+            <label class="option"><input type="checkbox" name="q1" value="b" /> El alumnado que practica baloncesto es la cuarta parte del que practica tenis.</label>
+            <label class="option"><input type="checkbox" name="q1" value="c" /> El alumnado que practica baloncesto es la mitad del que practica natación.</label>
+            <label class="option"><input type="checkbox" name="q1" value="d" /> El alumnado que practica tenis es la tercera parte del que practica natación.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">2. El total de alumnado participante es 50. ¿Qué porcentaje practica patinaje?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q2" value="a" /> 48%</label>
+            <label class="option"><input type="radio" name="q2" value="b" /> 24%</label>
+            <label class="option"><input type="radio" name="q2" value="c" /> 12%</label>
+            <label class="option"><input type="radio" name="q2" value="d" /> 16%</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b","d"]' data-type="multi">
+          <p class="q-title">3. Fijándote en la tabla de energía, selecciona las dos opciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q3" value="a" /> Si practico 1 hora de tenis, consumo 418 kilocalorías.</label>
+            <label class="option"><input type="checkbox" name="q3" value="b" /> Si practico 2 horas de baloncesto, consumo 688 calorías.</label>
+            <label class="option"><input type="checkbox" name="q3" value="c" /> Si practico 55 minutos de patinaje, consumo 420 calorías.</label>
+            <label class="option"><input type="checkbox" name="q3" value="d" /> Si practico 90 minutos de natación, consumo 540 calorías.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a"]' data-type="single">
+          <p class="q-title">4. En la gráfica de preferencias del alumnado, ¿qué porcentaje ha elegido natación como deporte preferido?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q4" value="a" /> 12,5%</label>
+            <label class="option"><input type="radio" name="q4" value="b" /> 13,5%</label>
+            <label class="option"><input type="radio" name="q4" value="c" /> 11,5%</label>
+            <label class="option"><input type="radio" name="q4" value="d" /> 22,5%</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["d"]' data-type="single">
+          <p class="q-title">5. Mario hizo 215 minutos entre natación y patinaje, consumiendo 1480 calorías. ¿Qué opción es correcta?</p>
+          <p class="q-help">Puedes ayudarte del sistema: \(x + y = 215\) y \(6x + 8y = 1480\).</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q5" value="a" /> 120 minutos patinando y 95 minutos nadando.</label>
+            <label class="option"><input type="radio" name="q5" value="b" /> 110 minutos nadando y 85 minutos patinando.</label>
+            <label class="option"><input type="radio" name="q5" value="c" /> 115 minutos patinando y 90 minutos nadando.</label>
+            <label class="option"><input type="radio" name="q5" value="d" /> 120 minutos nadando y 95 minutos patinando.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">6. ¿Cuál es la longitud de la cinta verde colocada sobre la circunferencia central del campo de baloncesto?</p>
+          <p class="q-help">Usa pi = 3,14 y radio = 2 m.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q6" value="a" /> 25,12 m</label>
+            <label class="option"><input type="radio" name="q6" value="b" /> 11,46 m</label>
+            <label class="option"><input type="radio" name="q6" value="c" /> 12,56 m</label>
+            <label class="option"><input type="radio" name="q6" value="d" /> 6,28 m</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["d"]' data-type="single">
+          <p class="q-title">7. Teniendo en cuenta las dimensiones del campo, calcula el área de la pista incluyendo la zona de seguridad alrededor.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q7" value="a" /> 480 m²</label>
+            <label class="option"><input type="radio" name="q7" value="b" /> 448 m²</label>
+            <label class="option"><input type="radio" name="q7" value="c" /> 540 m²</label>
+            <label class="option"><input type="radio" name="q7" value="d" /> 640 m²</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c","d"]' data-type="multi">
+          <p class="q-title">8. En “Tiro a canasta”, selecciona las dos expresiones correctas para calcular canastas de 2 y 3 puntos.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q8" value="a" /> x + y = 42 y 2x + 3y = 19</label>
+            <label class="option"><input type="checkbox" name="q8" value="b" /> 2x + y = 19 y x + 3y = 42</label>
+            <label class="option"><input type="checkbox" name="q8" value="c" /> x + y = 19 y 2x + 3y = 42</label>
+            <label class="option"><input type="checkbox" name="q8" value="d" /> y = 19 − x y y = (42 − 2x) / 3</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="primary" id="checkBtn">Corregir</button>
+          <button type="button" class="secondary" id="resetBtn">Reiniciar</button>
+        </div>
+      </form>
+
+      <p class="legend">Actividad de práctica sobre datos deportivos y resolución de problemas tipo PISA.</p>
+    </section>
+  </main>
+
+  <section class="card results wrap" id="resultsBox" aria-live="polite">
+    <h2>Resultado</h2>
+    <p class="score" id="scoreText">0 / 8</p>
+    <p class="summary" id="summaryText"></p>
+  </section>
+
+  <footer class="site-footer wrap">
+    <p>Recurso de práctica para fortalecer el razonamiento matemático en contextos de salud y deporte.</p>
+    <p>Recurso elaborado por Sergio Jodral Estepa, profesor de Matemáticas del IES Marqués de Comares.</p>
+  </footer>
+
+  <script src="../js/math-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script src="../js/deporte.js"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>

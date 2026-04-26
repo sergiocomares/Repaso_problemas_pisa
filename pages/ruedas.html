@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica PISA | ¡Sobre ruedas!</title>
+  <meta name="description" content="Actividad interactiva de matemáticas tipo PISA sobre transporte y movilidad." />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="ruedas-page">
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <header class="wrap activity-header">
+    <a class="back-link" href="../index.html">Volver a la portada</a>
+    <h1>Práctica PISA | ¡Sobre ruedas!</h1>
+    <p class="subtitle">
+      Pablo y Ana estudian distintos medios de transporte privados y comparan personas usuarias,
+      velocidades, recorridos y datos de movilidad sostenible.
+    </p>
+    <div class="pillbar" aria-label="Competencias trabajadas">
+      <span class="pill">Proporciones</span>
+      <span class="pill">Porcentajes</span>
+      <span class="pill">Velocidad y tiempo</span>
+      <span class="pill">Sistemas de ecuaciones</span>
+      <span class="pill">Geometría</span>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card scenario">
+      <h2>Situación</h2>
+      <p>Pablo y Ana están haciendo un estudio sobre medios de transporte privados y movilidad urbana.</p>
+
+      <div class="scenario-grid">
+        <article class="mini">
+          <h3>Transportes</h3>
+          <ul>
+            <li>Bicicleta: 8 personas, 5,5 metros/segundo.</li>
+            <li>Moto: 12 personas, 70 kilómetros/hora.</li>
+            <li>Patinete: 6 personas, 7 metros/segundo.</li>
+            <li>Coche: 24 personas, 115 kilómetros/hora.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Vehículo favorito</h3>
+          <ul>
+            <li>Moto: 35%.</li>
+            <li>Patinete: 15%.</li>
+            <li>Bicicleta: 27,5%.</li>
+            <li>Coche: porcentaje restante.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Parque</h3>
+          <ul>
+            <li>Zona total rectangular: 19 m x 16 m.</li>
+            <li>Glorieta central: diámetro 6 m.</li>
+            <li>Carril bici alrededor de toda la zona.</li>
+          </ul>
+          <div class="formula">\(L = 2 \cdot \pi \cdot r\)</div>
+        </article>
+
+        <article class="mini">
+          <h3>Carril bici semanal</h3>
+          <ul>
+            <li>Lunes: 12.</li>
+            <li>Martes: 9.</li>
+            <li>Miércoles: 14.</li>
+            <li>Viernes: 21.</li>
+            <li>Sábado: 37.</li>
+            <li>El domingo circuló el triple que el jueves.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="mini points-mini">
+        <h3>Trayecto de Ana</h3>
+        <p>El domingo Ana usa la moto por la mañana y el coche por la tarde. En total circula 3 horas y recorre 300 km.</p>
+      </div>
+    </section>
+
+    <section class="card quiz">
+      <h2>Preguntas</h2>
+
+      <form id="quizForm" novalidate>
+        <div class="question" data-answer='["c","d"]' data-type="multi">
+          <p class="q-title">1. Fijándote en la tabla Transportes, selecciona las dos afirmaciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q1" value="a" /> Las personas que utilizan el patinete son la tercera parte de las que usan la moto.</label>
+            <label class="option"><input type="checkbox" name="q1" value="b" /> Las personas que cogen la bicicleta son la cuarta parte de las que cogen el coche.</label>
+            <label class="option"><input type="checkbox" name="q1" value="c" /> El coche lo utiliza el triple de personas que la bicicleta.</label>
+            <label class="option"><input type="checkbox" name="q1" value="d" /> El patinete lo utilizan la mitad de personas que la moto.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">2. El total de personas es 50. ¿Qué porcentaje utiliza el patinete?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q2" value="a" /> 48%</label>
+            <label class="option"><input type="radio" name="q2" value="b" /> 24%</label>
+            <label class="option"><input type="radio" name="q2" value="c" /> 12%</label>
+            <label class="option"><input type="radio" name="q2" value="d" /> 16%</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b","d"]' data-type="multi">
+          <p class="q-title">3. Observa de nuevo la tabla Transportes y selecciona las dos opciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q3" value="a" /> Si cojo la bicicleta 1 minuto, recorro 230 metros.</label>
+            <label class="option"><input type="checkbox" name="q3" value="b" /> Si conduzco el coche 3 horas, recorro 345 kilómetros.</label>
+            <label class="option"><input type="checkbox" name="q3" value="c" /> Si cojo el patinete 75 segundos, recorro 460 metros.</label>
+            <label class="option"><input type="checkbox" name="q3" value="d" /> Si conduzco la moto 2 horas, recorro 140 kilómetros.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a"]' data-type="single">
+          <p class="q-title">4. Según el gráfico Elige tu vehículo favorito, ¿qué porcentaje de personas ha elegido el coche?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q4" value="a" /> 22,5%</label>
+            <label class="option"><input type="radio" name="q4" value="b" /> 23,5%</label>
+            <label class="option"><input type="radio" name="q4" value="c" /> 21,5%</label>
+            <label class="option"><input type="radio" name="q4" value="d" /> 12,5%</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["d"]' data-type="single">
+          <p class="q-title">5. Ana circula 3 horas entre moto y coche y recorre 300 km. ¿Qué opción es correcta?</p>
+          <p class="q-help">Puedes usar el sistema: \(x + y = 3\) y \(70x + 115y = 300\).</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q5" value="a" /> Conduce media hora el coche y 2 horas la moto.</label>
+            <label class="option"><input type="radio" name="q5" value="b" /> Conduce 2 horas el coche y media hora la moto.</label>
+            <label class="option"><input type="radio" name="q5" value="c" /> Conduce 1 hora el coche y 2 horas la moto.</label>
+            <label class="option"><input type="radio" name="q5" value="d" /> Conduce 1 hora la moto y 2 horas el coche.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">6. En la imagen del parque, se ha pintado una línea verde alrededor de la glorieta. ¿Cuál es su longitud?</p>
+          <p class="q-help">Usa pi = 3,14.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q6" value="a" /> 9,42 m</label>
+            <label class="option"><input type="radio" name="q6" value="b" /> 17,84 m</label>
+            <label class="option"><input type="radio" name="q6" value="c" /> 18,84 m</label>
+            <label class="option"><input type="radio" name="q6" value="d" /> 37,68 m</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">7. Teniendo en cuenta las medidas del parque, calcula el área de toda la zona incluyendo el carril bici que lo rodea.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q7" value="a" /> 418 m²</label>
+            <label class="option"><input type="radio" name="q7" value="b" /> 304 m²</label>
+            <label class="option"><input type="radio" name="q7" value="c" /> 475 m²</label>
+            <label class="option"><input type="radio" name="q7" value="d" /> 550 m²</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c","d"]' data-type="multi">
+          <p class="q-title">8. Con la información del carril bici, plantea la ecuación para calcular cuántas bicicletas y patinetes circularon el jueves y el domingo.</p>
+          <p class="q-help">A lo largo de la semana circularon 137 en total y el domingo fue el triple que el jueves.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q8" value="a" /> 93 + 3y = 137</label>
+            <label class="option"><input type="checkbox" name="q8" value="b" /> 137 + 4y = 93</label>
+            <label class="option"><input type="checkbox" name="q8" value="c" /> 35 + y + 58 + 3y = 137</label>
+            <label class="option"><input type="checkbox" name="q8" value="d" /> 4y + 93 = 137</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="primary" id="checkBtn">Corregir</button>
+          <button type="button" class="secondary" id="resetBtn">Reiniciar</button>
+        </div>
+      </form>
+
+      <p class="legend">Actividad de práctica sobre movilidad, transporte y razonamiento matemático.</p>
+    </section>
+  </main>
+
+  <section class="card results wrap" id="resultsBox" aria-live="polite">
+    <h2>Resultado</h2>
+    <p class="score" id="scoreText">0 / 8</p>
+    <p class="summary" id="summaryText"></p>
+  </section>
+
+  <footer class="site-footer wrap">
+    <p>Recurso de práctica para aplicar las matemáticas a la movilidad urbana y sostenible.</p>
+    <p>Recurso elaborado por Sergio Jodral Estepa, profesor de Matemáticas del IES Marqués de Comares.</p>
+  </footer>
+
+  <script src="../js/math-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script src="../js/ruedas.js"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>

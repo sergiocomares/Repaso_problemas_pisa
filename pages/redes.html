@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica PISA | Redes benéficas</title>
+  <meta name="description" content="Actividad interactiva de matemáticas tipo PISA sobre una campaña solidaria." />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="redes-page">
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <header class="wrap activity-header">
+    <a class="back-link" href="../index.html">Volver a la portada</a>
+    <h1>Práctica PISA | Redes benéficas</h1>
+    <p class="subtitle">
+      Paula y Luis han creado una web para recaudar fondos y ayudar a un refugio de animales.
+      Analiza los datos y resuelve los retos sobre su campaña solidaria.
+    </p>
+    <div class="pillbar" aria-label="Competencias trabajadas">
+      <span class="pill">Proporciones</span>
+      <span class="pill">Operaciones dinero</span>
+      <span class="pill">Porcentajes</span>
+      <span class="pill">Geometría</span>
+      <span class="pill">Lectura de gráficos</span>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card scenario">
+      <h2>Situación</h2>
+      <figure class="situation-photo">
+        <img src="../assets/redes-beneficas-foto.png" alt="Cartel de redes benéficas con objetivo de 2000 euros, camisetas, seguidores y gráfico" />
+      </figure>
+
+      <section class="calc-widget" aria-label="Calculadora básica para el alumnado">
+        <div class="calc-header">
+          <h3>Calculadora</h3>
+          <button type="button" id="calcToggle" class="calc-toggle" aria-expanded="true" aria-label="Mostrar u ocultar calculadora">×</button>
+        </div>
+        <div class="calc-body" id="calcBody">
+          <output id="calcDisplay" class="calc-display" aria-live="polite">0</output>
+
+          <div class="calc-keys" aria-label="Teclas de calculadora">
+            <button type="button" class="calc-key" data-action="clear">C</button>
+            <button type="button" class="calc-key calc-key-empty" tabindex="-1" aria-hidden="true"></button>
+            <button type="button" class="calc-key calc-key-empty" tabindex="-1" aria-hidden="true"></button>
+            <button type="button" class="calc-key calc-key-empty" tabindex="-1" aria-hidden="true"></button>
+
+            <button type="button" class="calc-key" data-value="(">(</button>
+            <button type="button" class="calc-key" data-value=")">)</button>
+            <button type="button" class="calc-key" data-action="square">x²</button>
+            <button type="button" class="calc-key" data-value="^">yˣ</button>
+
+            <button type="button" class="calc-key" data-action="sqrt">√x</button>
+            <button type="button" class="calc-key" data-action="inverse">1/x</button>
+            <button type="button" class="calc-key" data-value="pi">π</button>
+            <button type="button" class="calc-key" data-value="/">/</button>
+
+            <button type="button" class="calc-key" data-value="7">7</button>
+            <button type="button" class="calc-key" data-value="8">8</button>
+            <button type="button" class="calc-key" data-value="9">9</button>
+            <button type="button" class="calc-key" data-value="*">*</button>
+
+            <button type="button" class="calc-key" data-value="4">4</button>
+            <button type="button" class="calc-key" data-value="5">5</button>
+            <button type="button" class="calc-key" data-value="6">6</button>
+            <button type="button" class="calc-key" data-value="-">−</button>
+
+            <button type="button" class="calc-key" data-value="1">1</button>
+            <button type="button" class="calc-key" data-value="2">2</button>
+            <button type="button" class="calc-key" data-value="3">3</button>
+            <button type="button" class="calc-key" data-value="+">+</button>
+
+            <button type="button" class="calc-key" data-value="0">0</button>
+            <button type="button" class="calc-key" data-action="decimal">,</button>
+            <button type="button" class="calc-key" data-action="toggleSign">+/-</button>
+            <button type="button" class="calc-key calc-key-equals" data-action="equals">=</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="card quiz">
+      <h2>Preguntas</h2>
+
+      <form id="quizForm" novalidate>
+        <div class="question" data-answer='["a"]' data-type="single">
+          <p class="q-title">1. Observando la tabla de seguidores, ¿cuál es la proporción entre los seguidores totales de Paula y los de ambos?</p>
+          <p class="q-help">Selecciona la opción correcta.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q1" value="a" /> 300/550 = 6/11</label>
+            <label class="option"><input type="radio" name="q1" value="b" /> 550/350 = 11/7</label>
+            <label class="option"><input type="radio" name="q1" value="c" /> 250/550 = 5/11</label>
+            <label class="option"><input type="radio" name="q1" value="d" /> 550/250 = 11/5</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a","d"]' data-type="multi">
+          <p class="q-title">2. Atendiendo a los seguidores y a las publicaciones "me gustas", ¿cuánto dinero recaudó Luis en la 1.ª semana?</p>
+          <p class="q-help">Selecciona dos expresiones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q2" value="a" /> 80 · 1 + 20 · 150 · 0,10 = 80 + 300 = 380 euros.</label>
+            <label class="option"><input type="checkbox" name="q2" value="b" /> 100 · 1 + 20 · 150 · 0,10 = 100 + 300 = 400 euros.</label>
+            <label class="option"><input type="checkbox" name="q2" value="c" /> 80 · 1 + 10 · 100 · 0,10 = 80 + 100 = 180 euros.</label>
+            <label class="option"><input type="checkbox" name="q2" value="d" /> 80 · 1 − (−20 · 150 · 0,10) = 80 − (−300) = 80 + 300 = 380 euros.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a"]' data-type="single">
+          <p class="q-title">3. El 15% de los seguidores totales que consiguió Paula ha comprado una camiseta. ¿Cuántos seguidores compraron y cuánto dinero obtuvo Paula?</p>
+          <p class="q-help">Recuerda que Paula vendió 30 camisetas más que Luis.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q3" value="a" /> Seguidores = 45. Dinero recaudado = 675 euros.</label>
+            <label class="option"><input type="radio" name="q3" value="b" /> Seguidores = 35. Dinero recaudado = 450 euros.</label>
+            <label class="option"><input type="radio" name="q3" value="c" /> Seguidores = 15. Dinero recaudado = 150 euros.</label>
+            <label class="option"><input type="radio" name="q3" value="d" /> Seguidores = 30. Dinero recaudado = 300 euros.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a","b"]' data-type="multi">
+          <p class="q-title">4. El logo cuadrado del refugio ocupa el 12% del área total del cartel. ¿Cuál debe ser el lado del logo cuadrado?</p>
+          <p class="q-help">El cartel mide 30 cm × 20 cm. Puedes ayudarte de las fórmulas del área del cuadrado y del rectángulo.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q4" value="a" /> 60 mm.</label>
+            <label class="option"><input type="checkbox" name="q4" value="b" /> 6 cm.</label>
+            <label class="option"><input type="checkbox" name="q4" value="c" /> 10 dm².</label>
+            <label class="option"><input type="checkbox" name="q4" value="d" /> 100 cm².</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">5. Atendiendo a toda la información dada de las camisetas, ¿cuántas han vendido entre los dos?</p>
+          <p class="q-help">Puedes ayudarte de: \(15x + 15(x + 30) = 900\).</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q5" value="a" /> Entre los dos venden 75 camisetas.</label>
+            <label class="option"><input type="radio" name="q5" value="b" /> Entre los dos venden 60 camisetas.</label>
+            <label class="option"><input type="radio" name="q5" value="c" /> Entre los dos venden 55 camisetas.</label>
+            <label class="option"><input type="radio" name="q5" value="d" /> Entre los dos venden 55 camisetas.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">6. Atendiendo al dinero recaudado por la venta de camisetas, ¿cuántas camisetas más tendrían que vender si quieren conseguir 1500 euros?</p>
+          <p class="q-help">Puedes ayudarte de: \(900 + 15x = 1500\).</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q6" value="a" /> 50 camisetas.</label>
+            <label class="option"><input type="radio" name="q6" value="b" /> 40 camisetas.</label>
+            <label class="option"><input type="radio" name="q6" value="c" /> 25 camisetas.</label>
+            <label class="option"><input type="radio" name="q6" value="d" /> 70 camisetas.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a","d"]' data-type="multi">
+          <p class="q-title">7. ¿Han conseguido recaudar en estas cuatro semanas los 2000 euros que necesitaban?</p>
+          <p class="q-help">Suma dinero de camisetas + dinero de "me gustas" + donaciones de seguidores.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q7" value="a" /> No, aún les falta conseguir 150 euros o más.</label>
+            <label class="option"><input type="checkbox" name="q7" value="b" /> Sí, han conseguido justo los 2000 euros.</label>
+            <label class="option"><input type="checkbox" name="q7" value="c" /> Sí, han superado la cantidad que necesitaban.</label>
+            <label class="option"><input type="checkbox" name="q7" value="d" /> No, han conseguido 1850 euros.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">8. El 88% del cartel promocional se dedica a poner fotos. Atendiendo a las dimensiones de estas, ¿cuántas fotos se pueden colocar como máximo?</p>
+          <p class="q-help">Área para fotos: \(88\%\) de \(600\,\text{cm}^2\). Cada foto mide \(8 \times 6\,\text{cm}\).</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q8" value="a" /> 15 fotos.</label>
+            <label class="option"><input type="radio" name="q8" value="b" /> 11 fotos.</label>
+            <label class="option"><input type="radio" name="q8" value="c" /> 10 fotos.</label>
+            <label class="option"><input type="radio" name="q8" value="d" /> 6 fotos.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="primary" id="checkBtn">Corregir</button>
+          <button type="button" class="secondary" id="resetBtn">Reiniciar</button>
+        </div>
+      </form>
+
+      <p class="legend">Actividad de práctica sobre campaña solidaria real con contexto matemático.</p>
+    </section>
+  </main>
+
+  <section class="card results wrap" id="resultsBox" aria-live="polite">
+    <h2>Resultado</h2>
+    <p class="score" id="scoreText">0 / 8</p>
+    <p class="summary" id="summaryText"></p>
+  </section>
+
+  <footer class="site-footer wrap">
+    <p>Recurso de práctica para trabajar solidaridad y matemáticas en contextos reales.</p>
+    <p>Recurso elaborado por Sergio Jodral Estepa, profesor de Matemáticas del IES Marqués de Comares.</p>
+  </footer>
+
+  <script src="../js/math-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script src="../js/redes.js"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica PISA | Menudo huerto</title>
+  <meta name="description" content="Actividad interactiva de matemáticas tipo PISA sobre un huerto escolar." />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="huerto-page">
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <header class="wrap activity-header">
+    <a class="back-link" href="../index.html">Volver a la portada</a>
+    <h1>Práctica PISA | ¡Menudo huerto!</h1>
+    <p class="subtitle">
+      En el huerto del instituto se recogen datos de producción, crecimiento, geometría y lluvia.
+      Interpreta la información y resuelve los retos.
+    </p>
+    <div class="pillbar" aria-label="Competencias trabajadas">
+      <span class="pill">Interpretación de gráficas</span>
+      <span class="pill">Porcentajes y proporciones</span>
+      <span class="pill">Conversión de unidades</span>
+      <span class="pill">Áreas y volúmenes</span>
+      <span class="pill">Ecuaciones lineales</span>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card scenario">
+      <h2>Situación</h2>
+      <p>Se ha creado un huerto en el instituto donde se han plantado tomates, pepinos y pimientos.</p>
+
+      <div class="scenario-grid">
+        <article class="mini">
+          <h3>Recolección de hortalizas</h3>
+          <ul>
+            <li>Tomates (kg): abril 35, mayo 50, junio 45.</li>
+            <li>Pepinos (kg): abril 15, mayo 30, junio 30.</li>
+            <li>Pimientos (kg): abril 10, mayo 20, junio 25.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Pesos y receta</h3>
+          <ul>
+            <li>1 pepino pesa 200 g.</li>
+            <li>1 tomate pesa 50 g más que un pepino.</li>
+            <li>En la receta para 4 personas se usan 30 ml de vinagre.</li>
+          </ul>
+        </article>
+
+        <article class="mini">
+          <h3>Plano del huerto</h3>
+          <ul>
+            <li>Rectángulo exterior: 20 m × 10 m.</li>
+            <li>Zonas cultivadas coloreadas: dos círculos de radio 5 m.</li>
+            <li>Usa pi = 3,14.</li>
+          </ul>
+          <div class="formula">\(A = \pi r^2\)</div>
+        </article>
+
+        <article class="mini">
+          <h3>Crecimiento y lluvia</h3>
+          <ul>
+            <li>Crecimiento tomatera: \(x = 10t + 20\) cm.</li>
+            <li>Pluviometría semanal total: 44 l/m².</li>
+            <li>El jueves llovió el triple que el lunes.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="mini points-mini">
+        <h3>Bidones de agua de lluvia</h3>
+        <p>Los bidones usados para recoger agua tienen forma de cilindro.</p>
+      </div>
+    </section>
+
+    <section class="card quiz">
+      <h2>Preguntas</h2>
+
+      <form id="quizForm" novalidate>
+        <div class="question" data-answer='["b","c"]' data-type="multi">
+          <p class="q-title">9. Fijándote en la gráfica de recolección de hortalizas, señala las dos afirmaciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q1" value="a" /> En abril la diferencia entre pepinos y pimientos ha sido de 20 − 10 = 10 kg.</label>
+            <label class="option"><input type="checkbox" name="q1" value="b" /> En abril, mayo y junio se han recolectado 130 kg de tomates.</label>
+            <label class="option"><input type="checkbox" name="q1" value="c" /> En mayo se han recogido 100 kg de hortalizas.</label>
+            <label class="option"><input type="checkbox" name="q1" value="d" /> En abril se ha recogido el 50% de todos los pepinos recolectados en los tres meses.</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["c"]' data-type="single">
+          <p class="q-title">10. Con la gráfica de recolección y los pesos, ¿cuántos tomates se recogieron en mayo?</p>
+          <p class="q-help">En mayo se recogen 50 kg de tomates. Cada tomate pesa 250 g.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q2" value="a" /> 20 tomates</label>
+            <label class="option"><input type="radio" name="q2" value="b" /> 50 tomates</label>
+            <label class="option"><input type="radio" name="q2" value="c" /> 200 tomates</label>
+            <label class="option"><input type="radio" name="q2" value="d" /> 500 tomates</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a","d"]' data-type="multi">
+          <p class="q-title">11. Siguiendo la receta del gazpacho, calcula la cantidad de vinagre para 60 personas.</p>
+          <p class="q-help">Marca las dos respuestas correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q3" value="a" /> 450 ml</label>
+            <label class="option"><input type="checkbox" name="q3" value="b" /> 0,3 dm³</label>
+            <label class="option"><input type="checkbox" name="q3" value="c" /> 300 ml</label>
+            <label class="option"><input type="checkbox" name="q3" value="d" /> 0,45 dm³</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["a"]' data-type="single">
+          <p class="q-title">12. En el plano del huerto, calcula el área que NO está cultivada.</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q4" value="a" /> \(20 \cdot 10 - 2 \cdot \pi \cdot 25 = 43\,\text{m}^2\)</label>
+            <label class="option"><input type="radio" name="q4" value="b" /> \(10 \cdot 20 - \pi \cdot 25 = 121,5\,\text{m}^2\)</label>
+            <label class="option"><input type="radio" name="q4" value="c" /> \(2 \cdot \pi \cdot 25 = 157\,\text{m}^2\)</label>
+            <label class="option"><input type="radio" name="q4" value="d" /> \(20 \cdot 10 = 200\,\text{m}^2\)</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["d"]' data-type="single">
+          <p class="q-title">13. ¿Qué gráfica describe la fórmula de crecimiento x = 10 · t + 20?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q5" value="a" /> Gráfica que pasa por (0,30) y (6,90)</label>
+            <label class="option"><input type="radio" name="q5" value="b" /> Gráfica que pasa por (0,20) y (6,80), extendida a tiempos negativos</label>
+            <label class="option"><input type="radio" name="q5" value="c" /> Gráfica decreciente de (0,80) a (6,20)</label>
+            <label class="option"><input type="radio" name="q5" value="d" /> Gráfica que pasa por (0,20) y (6,80)</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">14. Según la fórmula de crecimiento de la tomatera, ¿cuánto tarda en alcanzar 40 cm?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q6" value="a" /> 3 días</label>
+            <label class="option"><input type="radio" name="q6" value="b" /> 2 semanas</label>
+            <label class="option"><input type="radio" name="q6" value="c" /> 3 semanas</label>
+            <label class="option"><input type="radio" name="q6" value="d" /> 2 días</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b"]' data-type="single">
+          <p class="q-title">15. Para conocer la cantidad de agua que cabe en el bidón, ¿qué fórmula usarías?</p>
+          <div class="options">
+            <label class="option"><input type="radio" name="q7" value="a" /> El volumen de un cono</label>
+            <label class="option"><input type="radio" name="q7" value="b" /> El volumen de un cilindro</label>
+            <label class="option"><input type="radio" name="q7" value="c" /> La superficie de un cilindro</label>
+            <label class="option"><input type="radio" name="q7" value="d" /> La superficie de un cono</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="question" data-answer='["b","c"]' data-type="multi">
+          <p class="q-title">16. En la imagen de pluviometría, plantea la ecuación para calcular cuánto llovió el lunes y el jueves.</p>
+          <p class="q-help">Si toda la semana han caído 44 l/m² y el jueves llovió el triple que el lunes, marca dos opciones correctas.</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="q8" value="a" /> x + 2,7 + 2x + 44 = 19,3</label>
+            <label class="option"><input type="checkbox" name="q8" value="b" /> x + 2,7 + 3x + 19,3 = 44</label>
+            <label class="option"><input type="checkbox" name="q8" value="c" /> 4x + 22 = 44</label>
+            <label class="option"><input type="checkbox" name="q8" value="d" /> 3x + 46,7 = 19,3</label>
+          </div>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="primary" id="checkBtn">Corregir</button>
+          <button type="button" class="secondary" id="resetBtn">Reiniciar</button>
+        </div>
+      </form>
+
+      <p class="legend">Actividad contextualizada para practicar matemáticas aplicadas a sostenibilidad y alimentación.</p>
+    </section>
+  </main>
+
+  <section class="card results wrap" id="resultsBox" aria-live="polite">
+    <h2>Resultado</h2>
+    <p class="score" id="scoreText">0 / 8</p>
+    <p class="summary" id="summaryText"></p>
+  </section>
+
+  <footer class="site-footer wrap">
+    <p>Recurso de práctica para aplicar las matemáticas a un proyecto de huerto escolar.</p>
+    <p>Recurso elaborado por Sergio Jodral Estepa, profesor de Matemáticas del IES Marqués de Comares.</p>
+  </footer>
+
+  <script src="../js/math-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script src="../js/huerto.js"></script>
+  <script src="../js/progress.js"></script>
+</body>
+</html>
